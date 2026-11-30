@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewa Winter Coat Drive | Sewa International USA – Pittsburgh Chapter</title>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        sewaNavy: '#252060',
+                        sewaOrange: '#F36F21',
+                        sewaGold: '#F8EA94',
+                        sewaBg: '#FFFDF7',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sewaBg text-slate-800 font-sans antialiased selection:bg-sewaGold selection:text-sewaNavy">
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-sewaNavy/10 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sewaOrange to-sewaNavy flex items-center justify-center shadow-sm shrink-0">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-sewaNavy text-base sm:text-lg leading-tight block">Sewa Winter Coat Drive</span>
+                    <span class="text-xs font-semibold text-sewaOrange block">Sewa International USA – Pittsburgh</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-sewaNavy">
+                <a href="#guidelines" class="hover:text-sewaOrange transition-colors">What to Donate</a>
+                <a href="#shelters" class="hover:text-sewaOrange transition-colors">Recipient Shelters</a>
+                <a href="#contact" class="px-4 py-2 rounded-xl bg-sewaOrange text-white hover:bg-sewaOrange/90 shadow-sm transition-all">Contact Organizer</a>
+            </nav>
+
+            <a href="#contact" class="md:hidden px-3.5 py-2 rounded-xl bg-sewaOrange text-white text-xs font-bold shadow-sm">
+                Contact
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Banner -->
+        <section class="relative overflow-hidden bg-sewaNavy text-white">
+            <div class="absolute inset-0 opacity-15 pointer-events-none">
+                <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-sewaOrange blur-3xl"></div>
+                <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-sewaGold blur-3xl"></div>
+            </div>
+
+            <div class="relative max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20 text-center">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sewaGold text-sewaNavy text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-sm mb-5">
+                    Community Winter Drive • Pittsburgh, PA
+                </span>
+                <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight max-w-3xl mx-auto">
+                    Help Keep Our Community <span class="text-sewaGold">Warm This Winter</span>
+                </h1>
+                <p class="mt-4 text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed">
+                    Donate new and gently used winter coats, jackets, and cold-weather gear. Every item collected is delivered directly to local Pittsburgh shelters and families in need.
+                </p>
+
+                <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+                    <a href="#contact" class="px-6 py-3.5 rounded-2xl bg-sewaOrange hover:bg-sewaOrange/90 text-white font-display font-bold text-sm sm:text-base shadow-lg transition-all">
+                        Coordinate a Coat Donation
+                    </a>
+                    <a href="#shelters" class="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-display font-bold text-sm sm:text-base transition-all">
+                        View Recipient Shelters
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Donation Checklist & Guidelines -->
+        <section id="guidelines" class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-sewaOrange">Donation Guidelines</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-sewaNavy mt-1">What Items Are Needed Most</h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-2">
+                    To ensure every neighbor receives warm, ready-to-wear winter protection, please review our quick donation checklist.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Accepted Items Card -->
+                <div class="bg-white rounded-3xl border-2 border-sewaNavy/15 p-6 sm:p-7 shadow-sm">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-lg">✓</div>
+                        <h3 class="font-display text-lg sm:text-xl font-extrabold text-sewaNavy">Happily Accepted</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sewaOrange font-bold">•</span>
+                            <span><strong>Heavy Winter Coats & Parkas:</strong> Men's, women's, and children's insulated coats in all sizes.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sewaOrange font-bold">•</span>
+                            <span><strong>Warm Fleece & Windbreakers:</strong> Clean, layered jackets suitable for freezing weather.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sewaOrange font-bold">•</span>
+                            <span><strong>Cold-Weather Accessories:</strong> New or clean winter hats, waterproof gloves, mittens, and scarves.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-sewaOrange font-bold">•</span>
+                            <span><strong>Condition Check:</strong> Freshly washed with working zippers, snaps, and buttons.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Not Accepted Card -->
+                <div class="bg-white rounded-3xl border-2 border-sewaNavy/15 p-6 sm:p-7 shadow-sm">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-lg">!</div>
+                        <h3 class="font-display text-lg sm:text-xl font-extrabold text-sewaNavy">Please Do Not Include</h3>
+                    </div>
+                    <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-slate-400 font-bold">•</span>
+                            <span>Coats with broken zippers, missing buttons, rips, or heavy stains.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-slate-400 font-bold">•</span>
+                            <span>Lightweight summer shirts, swimwear, or non-winter apparel.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-slate-400 font-bold">•</span>
+                            <span>Unwashed items or clothing with pet hair or strong odors.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-slate-400 font-bold">•</span>
+                            <span>Household appliances, toys, or non-clothing items.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Pittsburgh Recipient Shelters -->
+        <section id="shelters" class="bg-sewaNavy/5 border-y border-sewaNavy/10 py-14 sm:py-16">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-sewaOrange">Direct Community Impact</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-sewaNavy mt-1">Where Your Coats Go</h2>
+                    <p class="text-sm sm:text-base text-slate-600 mt-2">
+                        All donated winter gear supports trusted Pittsburgh-area shelters and community clothing closets.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Shelter 1: SHIM -->
+                    <div class="bg-white rounded-3xl p-6 border border-sewaNavy/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-sewaGold text-sewaNavy text-xs font-bold mb-3">South Hills Partner</span>
+                            <h3 class="font-display text-lg font-extrabold text-sewaNavy">South Hills Interfaith Movement (SHIM)</h3>
+                            <p class="text-xs font-semibold text-sewaOrange mt-1">2601 South Park Rd, Bethel Park, PA</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                SHIM's Community Clothing Closet distributes free winter coats and cold-weather essentials directly to local families in the South Hills.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-slate-500">
+                            Drop-Off Hours: Mon – Fri, 9:00 AM – 4:00 PM
+                        </div>
+                    </div>
+
+                    <!-- Shelter 2: Light of Life -->
+                    <div class="bg-white rounded-3xl p-6 border border-sewaNavy/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-sewaGold text-sewaNavy text-xs font-bold mb-3">North Side Outreach</span>
+                            <h3 class="font-display text-lg font-extrabold text-sewaNavy">Light of Life Rescue Mission</h3>
+                            <p class="text-xs font-semibold text-sewaOrange mt-1">720 E Lacock St, Pittsburgh, PA</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Provides heavy winter coats, hats, and gloves directly to individuals and families experiencing homelessness across Pittsburgh.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-slate-500">
+                            Drop-Off Hours: Mon – Fri, 9:00 AM – 3:00 PM
+                        </div>
+                    </div>
+
+                    <!-- Shelter 3: East End Cooperative Ministry -->
+                    <div class="bg-white rounded-3xl p-6 border border-sewaNavy/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-sewaGold text-sewaNavy text-xs font-bold mb-3">East Liberty Shelter</span>
+                            <h3 class="font-display text-lg font-extrabold text-sewaNavy">East End Cooperative Ministry</h3>
+                            <p class="text-xs font-semibold text-sewaOrange mt-1">6140 Station St, Pittsburgh, PA</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Operates a winterized shelter and community hub, placing warm outerwear straight into the hands of shelter residents.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-slate-500">
+                            Drop-Off Hours: Mon – Fri, 8:00 AM – 5:00 PM
+                        </div>
+                    </div>
+
+                    <!-- Shelter 4: St. Vincent de Paul -->
+                    <div class="bg-white rounded-3xl p-6 border border-sewaNavy/15 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-sewaGold text-sewaNavy text-xs font-bold mb-3">Weekend Drop-Off Option</span>
+                            <h3 class="font-display text-lg font-extrabold text-sewaNavy">Society of St. Vincent de Paul</h3>
+                            <p class="text-xs font-semibold text-sewaOrange mt-1">3423 Library Rd, Castle Shannon, PA</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Channels clothing vouchers and winter coats to Pittsburgh-area families in need with convenient seven-day drop-off hours.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-slate-500">
+                            Hours: Mon – Sat 9 AM – 7 PM • Sun 11 AM – 5 PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Prominent Outreach Sign & Coordinator Contact Section -->
+        <section id="contact" class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+            <!-- High-Visibility Outreach Sign Banner -->
+            <div class="rounded-3xl bg-sewaGold border-2 border-sewaOrange p-6 sm:p-8 text-center shadow-md mb-10">
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-sewaOrange text-white mb-3 shadow-sm">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+                    </svg>
+                </div>
+                <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-sewaNavy tracking-tight">
+                    Please reach out for any further questions!
+                </h2>
+                <p class="text-sewaNavy/85 font-medium text-sm sm:text-base mt-2 max-w-2xl mx-auto">
+                    Ready to donate coats, want to coordinate a porch pickup, or have questions about sizes and drop-off times? Call, text, or send an email anytime.
+                </p>
+            </div>
+
+            <!-- Two-Column Contact & Drive Coordination Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                <!-- Left Column: Coordinator Contact Details Card -->
+                <div class="lg:col-span-7 bg-white rounded-3xl border border-sewaNavy/15 shadow-md overflow-hidden flex flex-col">
+                    <div class="bg-sewaNavy px-6 py-5 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-sewaGold block">Coat Drive Organizer</span>
+                            <h3 class="font-display text-xl font-extrabold text-white">Direct Contact Information</h3>
+                        </div>
+                        <button
+                            type="button"
+                            onclick="copyText('Sohum Paranjpe | Phone: (412) 218-5610 | Email: sohumparanjpe@gmail.com | Organization: Sewa International USA – Pittsburgh Chapter', 'All contact details copied!')"
+                            class="px-3.5 py-2 rounded-xl bg-sewaOrange hover:bg-sewaOrange/90 active:scale-95 text-white text-xs font-bold shadow transition-all cursor-pointer shrink-0"
+                        >
+                            Copy All
+                        </button>
+                    </div>
+
+                    <div class="p-6 space-y-4 flex-1 flex flex-col justify-center">
+                        <!-- Coordinator Name & Organization -->
+                        <div class="p-4 rounded-2xl bg-sewaBg border border-sewaNavy/10">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-500 block">Organizer</span>
+                            <p class="font-display text-lg font-extrabold text-sewaNavy mt-0.5">Sohum Paranjpe</p>
+                            <span class="text-xs font-semibold text-sewaOrange">Sewa International USA – Pittsburgh Chapter</span>
+                        </div>
+
+                        <!-- Phone Number with Clickable tel: + Copy Button -->
+                        <div class="p-4 rounded-2xl bg-sewaBg border border-sewaNavy/10 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-500 block">Phone / Text</span>
+                                <a href="tel:4122185610" class="font-display text-lg font-extrabold text-sewaNavy hover:text-sewaOrange transition-colors mt-0.5 inline-block">
+                                    (412) 218-5610
+                                </a>
+                                <span class="block text-xs text-slate-500">Tap number to call or text</span>
+                            </div>
+                            <button
+                                type="button"
+                                onclick="copyText('(412) 218-5610', 'Phone number copied!')"
+                                aria-label="Copy phone number"
+                                class="p-3 rounded-xl bg-white border border-sewaNavy/15 text-sewaNavy hover:bg-sewaNavy hover:text-white transition-colors cursor-pointer shrink-0"
+                                title="Copy Phone Number"
+                            >
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Email with Clickable mailto: + Copy Button -->
+                        <div class="p-4 rounded-2xl bg-sewaBg border border-sewaNavy/10 flex items-center justify-between gap-3">
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-500 block">Email Address</span>
+                                <a href="mailto:sohumparanjpe@gmail.com?subject=Sewa%20Winter%20Coat%20Drive" class="font-display text-base font-extrabold text-sewaNavy hover:text-sewaOrange transition-colors mt-0.5 block truncate">
+                                    sohumparanjpe@gmail.com
+                                </a>
+                                <span class="block text-xs text-slate-500">Tap to open your email app</span>
+                            </div>
+                            <button
+                                type="button"
+                                onclick="copyText('sohumparanjpe@gmail.com', 'Email address copied!')"
+                                aria-label="Copy email address"
+                                class="p-3 rounded-xl bg-white border border-sewaNavy/15 text-sewaNavy hover:bg-sewaNavy hover:text-white transition-colors cursor-pointer shrink-0"
+                                title="Copy Email Address"
+                            >
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Chapter & Donation Coordination Summary Card -->
+                <div class="lg:col-span-5 bg-white rounded-3xl border border-sewaNavy/15 shadow-md overflow-hidden flex flex-col">
+                    <div class="bg-sewaOrange px-6 py-5">
+                        <span class="text-xs font-bold uppercase tracking-wider text-sewaGold block">Local Chapter Initiative</span>
+                        <h3 class="font-display text-xl font-extrabold text-white">How to Donate</h3>
+                    </div>
+
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-5">
+                        <div class="space-y-4">
+                            <div class="p-4 rounded-2xl bg-sewaBg border border-sewaNavy/10">
+                                <span class="text-xs font-bold uppercase tracking-wider text-slate-500 block">Organization</span>
+                                <p class="font-display text-base font-extrabold text-sewaNavy mt-0.5">Sewa International USA – Pittsburgh Chapter</p>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                    100% of collected coats are sorted and delivered directly to Pittsburgh-area shelters and community closets.
+                                </p>
+                            </div>
+
+                            <ul class="space-y-3 text-sm text-slate-700">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="w-6 h-6 rounded-full bg-sewaGold text-sewaNavy font-display font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+                                    <span>Gather clean, gently used or new winter coats, jackets, hats, and gloves.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="w-6 h-6 rounded-full bg-sewaGold text-sewaNavy font-display font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+                                    <span>Call, text, or email <strong>Sohum Paranjpe</strong> to arrange a local drop-off or porch pickup.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                            <a href="tel:4122185610" class="py-3 px-4 rounded-xl bg-sewaNavy hover:bg-sewaNavy/90 text-white font-display font-bold text-sm text-center shadow transition-colors">
+                                Call / Text Now
+                            </a>
+                            <a href="mailto:sohumparanjpe@gmail.com?subject=Sewa%20Winter%20Coat%20Drive" class="py-3 px-4 rounded-xl bg-sewaGold hover:bg-sewaGold/80 text-sewaNavy border border-sewaOrange/40 font-display font-bold text-sm text-center transition-colors">
+                                Send Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-sewaNavy text-white py-8 px-4 sm:px-6 text-center">
+        <div class="max-w-5xl mx-auto">
+            <p class="font-display font-bold text-sm sm:text-base">Sewa Winter Coat Drive • Sewa International USA – Pittsburgh Chapter</p>
+            <p class="text-xs text-slate-300 mt-1">Questions? Call or text (412) 218-5610 or email sohumparanjpe@gmail.com</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 bg-sewaNavy text-white px-4 py-3 rounded-2xl shadow-xl border border-sewaGold/40 text-sm font-semibold opacity-0 translate-y-4 pointer-events-none transition-all duration-300">
+        <span id="toastMessage">Copied!</span>
+    </div>
+
+    <!-- JavaScript for Clipboard Copy -->
+    <script>
+        /**
+         * Copies text to clipboard using a temporary textarea and document.execCommand('copy')
+         * so it works reliably across all browsers, mobile devices, and iframes.
+         */
+        function copyText(textToCopy, feedbackMessage) {
+            const tempTextarea = document.createElement("textarea");
+            tempTextarea.value = textToCopy;
+            tempTextarea.setAttribute("readonly", "");
+            tempTextarea.style.position = "absolute";
+            tempTextarea.style.left = "-9999px";
+            document.body.appendChild(tempTextarea);
+
+            try {
+                tempTextarea.select();
+                document.execCommand("copy");
+                showToast(feedbackMessage);
+            } catch (error) {
+                showToast("Please reach out at (412) 218-5610 or sohumparanjpe@gmail.com");
+            } finally {
+                document.body.removeChild(tempTextarea);
+            }
+        }
+
+        /**
+         * Displays a smooth toast notification in the bottom-right corner.
+         */
+        let toastTimer;
+        function showToast(message) {
+            const toast = document.getElementById("toast");
+            const toastMessage = document.getElementById("toastMessage");
+            if (!toast || !toastMessage) return;
+
+            toastMessage.textContent = message;
+            toast.classList.remove("opacity-0", "translate-y-4", "pointer-events-none");
+            toast.classList.add("opacity-100", "translate-y-0");
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add("opacity-0", "translate-y-4", "pointer-events-none");
+                toast.classList.remove("opacity-100", "translate-y-0");
+            }, 3200);
+        }
+    </script>
+</body>
+</html>
